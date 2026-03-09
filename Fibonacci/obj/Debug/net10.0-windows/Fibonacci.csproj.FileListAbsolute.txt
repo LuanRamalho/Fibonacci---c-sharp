@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\bin\Debug\net10.0-windows\Fibonacci.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\bin\Debug\net10.0-windows\Fibonacci.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\bin\Debug\net10.0-windows\Fibonacci.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\bin\Debug\net10.0-windows\Fibonacci.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\bin\Debug\net10.0-windows\Fibonacci.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\Fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\Fibonacci.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\Fibonacci.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\Fibonacci.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\Fibonacci.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\refint\Fibonacci.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\Fibonacci.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\Fibonacci.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Fibonacci\obj\Debug\net10.0-windows\ref\Fibonacci.dll
